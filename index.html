@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>五子棋</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>五子棋</h1>
+
+  <div id="status-bar">⚫ 黑棋回合</div>
+
+  <div id="board-wrapper">
+    <div id="board"></div>
+  </div>
+
+  <div id="controls">
+    <div id="player-indicator">
+      輪到：
+      <div id="current-piece-preview" class="piece black"></div>
+    </div>
+    <button id="btn-restart">重新開始</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
